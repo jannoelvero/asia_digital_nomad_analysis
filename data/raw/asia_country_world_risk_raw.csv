@@ -1,0 +1,49 @@
+country,iso3,world_risk_index,disaster_exposure,disaster_vulnerability,disaster_susceptibility,lack_of_coping_capacity,lack_of_adaptive_capacity,world_risk_year,world_risk_source,world_risk_data_status
+Afghanistan,AFG,3.7,0.25,54.81,32.13,73.62,69.61,2025,WorldRiskIndex 2025,available
+Armenia,ARM,1.91,0.23,15.85,9.21,42.5,10.18,2025,WorldRiskIndex 2025,available
+Azerbaijan,AZE,2.4,0.23,25.03,26.73,12.95,45.28,2025,WorldRiskIndex 2025,available
+Bahrain,BHR,0.87,0.14,5.45,7.13,2.66,8.55,2025,WorldRiskIndex 2025,available
+Bangladesh,BGD,26.71,16.57,43.07,27.09,59.29,49.73,2025,WorldRiskIndex 2025,available
+Bhutan,BTN,1.11,0.1,12.4,8.18,8.86,26.28,2025,WorldRiskIndex 2025,available
+Brunei,BRN,1.31,0.33,5.2,9.62,2.17,6.73,2025,WorldRiskIndex 2025,available
+Cambodia,KHM,8.14,2.47,26.81,29.87,13.97,46.19,2025,WorldRiskIndex 2025,available
+China,CHN,30.62,64.59,14.52,8.96,11.44,29.85,2025,WorldRiskIndex 2025,available
+Cyprus,CYP,3.36,1.02,11.09,8.93,4.56,33.45,2025,WorldRiskIndex 2025,available
+Georgia,GEO,3.8,0.73,19.82,19.92,10.32,37.9,2025,WorldRiskIndex 2025,available
+India,IND,40.73,35.99,46.1,34.56,54.08,52.43,2025,WorldRiskIndex 2025,available
+Indonesia,IDN,39.8,39.89,39.71,24.8,51.27,49.24,2025,WorldRiskIndex 2025,available
+Iran,IRN,16.3,12.49,21.28,20.42,57.17,8.25,2025,WorldRiskIndex 2025,available
+Iraq,IRQ,9.06,1.72,47.68,37.66,55.7,51.67,2025,WorldRiskIndex 2025,available
+Israel,ISR,3.69,0.88,15.48,11.92,9.57,32.52,2025,WorldRiskIndex 2025,available
+Japan,JPN,24.81,43.67,14.09,13.44,6.99,29.8,2025,WorldRiskIndex 2025,available
+Jordan,JOR,3.21,0.57,18.12,14.34,9.48,43.76,2025,WorldRiskIndex 2025,available
+Kazakhstan,KAZ,1.73,0.25,11.99,14.64,10.24,11.49,2025,WorldRiskIndex 2025,available
+Kuwait,KWT,2.42,1.05,5.56,4.53,2.55,14.9,2025,WorldRiskIndex 2025,available
+Kyrgyzstan,KGZ,2.72,0.22,33.68,15.53,47.73,51.55,2025,WorldRiskIndex 2025,available
+Laos,LAO,3.0,0.38,23.63,16.1,13.57,60.42,2025,WorldRiskIndex 2025,available
+Lebanon,LBN,4.29,0.38,48.38,30.59,58.53,63.23,2025,WorldRiskIndex 2025,available
+Malaysia,MYS,14.28,8.64,23.61,16.46,20.53,38.95,2025,WorldRiskIndex 2025,available
+Maldives,MDV,1.04,0.11,9.82,9.86,9.93,9.66,2025,WorldRiskIndex 2025,available
+Mongolia,MNG,1.96,0.21,18.35,12.69,11.29,43.16,2025,WorldRiskIndex 2025,available
+Myanmar,MMR,36.91,22.43,60.74,55.42,64.47,62.72,2025,WorldRiskIndex 2025,available
+Nepal,NPL,2.6,0.25,27.01,27.07,13.39,54.36,2025,WorldRiskIndex 2025,available
+North Korea,PRK,11.7,7.22,18.97,8.17,12.74,65.56,2025,WorldRiskIndex 2025,available
+Oman,OMN,7.84,6.68,9.2,16.59,4.79,9.8,2025,WorldRiskIndex 2025,available
+Pakistan,PAK,26.82,13.11,54.85,40.52,63.3,64.34,2025,WorldRiskIndex 2025,available
+Philippines,PHL,46.56,39.99,54.2,50.1,58.54,54.3,2025,WorldRiskIndex 2025,available
+Qatar,QAT,0.88,0.15,5.19,3.37,2.31,17.98,2025,WorldRiskIndex 2025,available
+Saudi Arabia,SAU,9.67,5.25,17.81,9.35,19.06,31.71,2025,WorldRiskIndex 2025,available
+Singapore,SGP,0.67,0.15,2.99,3.92,0.86,7.94,2025,WorldRiskIndex 2025,available
+South Korea,KOR,11.01,9.96,12.17,8.72,8.0,25.84,2025,WorldRiskIndex 2025,available
+Sri Lanka,LKA,4.87,1.6,14.83,18.75,12.37,14.07,2025,WorldRiskIndex 2025,available
+State of Palestine,PSE,,,,,,,2025,WorldRiskIndex 2025,unavailable
+Syria,SYR,12.65,2.53,63.24,51.54,74.84,65.56,2025,WorldRiskIndex 2025,available
+Tajikistan,TJK,2.9,0.23,36.56,22.01,45.42,48.89,2025,WorldRiskIndex 2025,available
+Thailand,THA,20.03,14.32,28.03,12.35,49.29,36.18,2025,WorldRiskIndex 2025,available
+Timor-Leste,TLS,7.25,2.93,17.94,8.33,12.63,54.9,2025,WorldRiskIndex 2025,available
+Turkmenistan,TKM,1.27,0.17,9.43,9.31,3.14,28.73,2025,WorldRiskIndex 2025,available
+Türkiye,TUR,14.62,8.9,24.01,16.04,54.07,15.95,2025,WorldRiskIndex 2025,available
+United Arab Emirates,ARE,5.97,3.77,9.44,6.44,4.22,30.97,2025,WorldRiskIndex 2025,available
+Uzbekistan,UZB,1.42,0.18,11.19,10.02,10.82,12.92,2025,WorldRiskIndex 2025,available
+Vietnam,VNM,25.92,26.73,25.14,24.42,13.0,50.05,2025,WorldRiskIndex 2025,available
+Yemen,YEM,24.83,9.12,67.59,59.67,72.95,70.93,2025,WorldRiskIndex 2025,available

@@ -1,0 +1,49 @@
+country,iso3,m49_code,region
+Afghanistan,AFG,004,Southern Asia
+Armenia,ARM,051,Western Asia
+Azerbaijan,AZE,031,Western Asia
+Bahrain,BHR,048,Western Asia
+Bangladesh,BGD,050,Southern Asia
+Bhutan,BTN,064,Southern Asia
+Brunei,BRN,096,South-eastern Asia
+Cambodia,KHM,116,South-eastern Asia
+China,CHN,156,Eastern Asia
+Cyprus,CYP,196,Western Asia
+Georgia,GEO,268,Western Asia
+India,IND,356,Southern Asia
+Indonesia,IDN,360,South-eastern Asia
+Iran,IRN,364,Southern Asia
+Iraq,IRQ,368,Western Asia
+Israel,ISR,376,Western Asia
+Japan,JPN,392,Eastern Asia
+Jordan,JOR,400,Western Asia
+Kazakhstan,KAZ,398,Central Asia
+Kuwait,KWT,414,Western Asia
+Kyrgyzstan,KGZ,417,Central Asia
+Laos,LAO,418,South-eastern Asia
+Lebanon,LBN,422,Western Asia
+Malaysia,MYS,458,South-eastern Asia
+Maldives,MDV,462,Southern Asia
+Mongolia,MNG,496,Eastern Asia
+Myanmar,MMR,104,South-eastern Asia
+Nepal,NPL,524,Southern Asia
+North Korea,PRK,408,Eastern Asia
+Oman,OMN,512,Western Asia
+Pakistan,PAK,586,Southern Asia
+Philippines,PHL,608,South-eastern Asia
+Qatar,QAT,634,Western Asia
+Saudi Arabia,SAU,682,Western Asia
+Singapore,SGP,702,South-eastern Asia
+South Korea,KOR,410,Eastern Asia
+Sri Lanka,LKA,144,Southern Asia
+State of Palestine,PSE,275,Western Asia
+Syria,SYR,760,Western Asia
+Tajikistan,TJK,762,Central Asia
+Thailand,THA,764,South-eastern Asia
+Timor-Leste,TLS,626,South-eastern Asia
+Turkmenistan,TKM,795,Central Asia
+Türkiye,TUR,792,Western Asia
+United Arab Emirates,ARE,784,Western Asia
+Uzbekistan,UZB,860,Central Asia
+Vietnam,VNM,704,South-eastern Asia
+Yemen,YEM,887,Western Asia

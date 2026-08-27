@@ -1,0 +1,49 @@
+country,iso3,health_expenditure_year,health_expenditure_per_capita_usd,health_expenditure_data_status,health_expenditure_source
+Afghanistan,AFG,2023.0,59.06770706,available,World Bank / WHO
+Armenia,ARM,2023.0,766.95874023,available,World Bank / WHO
+Azerbaijan,AZE,2023.0,299.81060791,available,World Bank / WHO
+Bahrain,BHR,2023.0,1175.81628418,available,World Bank / WHO
+Bangladesh,BGD,2023.0,53.46432495,available,World Bank / WHO
+Bhutan,BTN,2023.0,162.19680786,available,World Bank / WHO
+Brunei,BRN,2023.0,733.00543213,available,World Bank / WHO
+Cambodia,KHM,2023.0,114.56295776,available,World Bank / WHO
+China,CHN,2023.0,763.37762451,available,World Bank / WHO
+Cyprus,CYP,2023.0,2899.36499023,available,World Bank / WHO
+Georgia,GEO,2023.0,554.3248291,available,World Bank / WHO
+India,IND,2023.0,84.68669891,available,World Bank / WHO
+Indonesia,IDN,2023.0,131.77729797,available,World Bank / WHO
+Iran,IRN,2023.0,267.059021,available,World Bank / WHO
+Iraq,IRQ,2023.0,333.29360962,available,World Bank / WHO
+Israel,ISR,2023.0,3927.69873047,available,World Bank / WHO
+Japan,JPN,2023.0,3638.19287109,available,World Bank / WHO
+Jordan,JOR,2023.0,342.10394287,available,World Bank / WHO
+Kazakhstan,KAZ,2023.0,489.71456909,available,World Bank / WHO
+Kuwait,KWT,2023.0,1679.12353516,available,World Bank / WHO
+Kyrgyzstan,KGZ,2023.0,96.65081787,available,World Bank / WHO
+Laos,LAO,2023.0,27.41773605,available,World Bank / WHO
+Lebanon,LBN,2023.0,260.8119812,available,World Bank / WHO
+Malaysia,MYS,2023.0,450.33853149,available,World Bank / WHO
+Maldives,MDV,2023.0,1159.02819824,available,World Bank / WHO
+Mongolia,MNG,2023.0,359.60980225,available,World Bank / WHO
+Myanmar,MMR,2023.0,56.18909836,available,World Bank / WHO
+Nepal,NPL,2023.0,83.96018982,available,World Bank / WHO
+North Korea,PRK,,,unavailable,World Bank / WHO
+Oman,OMN,2023.0,732.04089355,available,World Bank / WHO
+Pakistan,PAK,2023.0,30.48608398,available,World Bank / WHO
+Philippines,PHL,2023.0,194.05484009,available,World Bank / WHO
+Qatar,QAT,2023.0,1804.35424805,available,World Bank / WHO
+Saudi Arabia,SAU,2023.0,1825.2545166,available,World Bank / WHO
+Singapore,SGP,2023.0,3921.60253906,available,World Bank / WHO
+South Korea,KOR,2024.0,3136.78564453,available,World Bank / WHO
+Sri Lanka,LKA,2023.0,134.23654175,available,World Bank / WHO
+State of Palestine,PSE,2023.0,345.67965698,available,World Bank / WHO
+Syria,SYR,2023.0,33.34017944,available,World Bank / WHO
+Tajikistan,TJK,2023.0,85.14702606,available,World Bank / WHO
+Thailand,THA,2023.0,326.50482178,available,World Bank / WHO
+Timor-Leste,TLS,2023.0,144.21452332,available,World Bank / WHO
+Turkmenistan,TKM,2023.0,581.38220215,available,World Bank / WHO
+Türkiye,TUR,2023.0,547.8145752,available,World Bank / WHO
+United Arab Emirates,ARE,2023.0,2401.52026367,available,World Bank / WHO
+Uzbekistan,UZB,2023.0,192.11869812,available,World Bank / WHO
+Vietnam,VNM,2023.0,197.19210815,available,World Bank / WHO
+Yemen,YEM,2023.0,47.78109741,available,World Bank / WHO

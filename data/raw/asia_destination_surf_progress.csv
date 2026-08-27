@@ -1,0 +1,107 @@
+destination,surf_features_30km,natural_surf_spots_30km,surf_services_30km,artificial_surf_facilities_30km,surfing_available,surf_collection_status,destination_id,country,iso3
+Bandar Seri Begawan,0.0,0.0,0.0,0.0,0.0,success,1,Brunei,BRN
+Phnom Penh,1.0,1.0,0.0,0.0,1.0,success,3,Cambodia,KHM
+Sihanoukville,0.0,0.0,0.0,0.0,0.0,success,5,Cambodia,KHM
+Denpasar,19.0,11.0,7.0,1.0,1.0,success,7,Indonesia,IDN
+Vientiane,0.0,0.0,0.0,0.0,0.0,success,9,Laos,LAO
+Pakse,0.0,0.0,0.0,0.0,0.0,success,11,Laos,LAO
+George Town,0.0,0.0,0.0,0.0,0.0,success,13,Malaysia,MYS
+Yangon,0.0,0.0,0.0,0.0,0.0,success,15,Myanmar,MMR
+Naypyidaw,0.0,0.0,0.0,0.0,0.0,success,17,Myanmar,MMR
+Manila,0.0,0.0,0.0,0.0,0.0,success,18,Philippines,PHL
+Cebu,0.0,0.0,0.0,0.0,0.0,success,19,Philippines,PHL
+Singapore,1.0,1.0,0.0,0.0,1.0,success,21,Singapore,SGP
+Chiang Mai,0.0,0.0,0.0,0.0,0.0,success,23,Thailand,THA
+Dili,0.0,0.0,0.0,0.0,0.0,success,25,Timor-Leste,TLS
+Hanoi,0.0,0.0,0.0,0.0,0.0,success,27,Vietnam,VNM
+Shanghai,0.0,0.0,0.0,0.0,0.0,success,29,China,CHN
+Tokyo,2.0,0.0,2.0,0.0,0.0,success,32,Japan,JPN
+Osaka,0.0,0.0,0.0,0.0,0.0,success,33,Japan,JPN
+Ulaanbaatar,0.0,0.0,0.0,0.0,0.0,success,35,Mongolia,MNG
+Seoul,0.0,0.0,0.0,0.0,0.0,success,37,South Korea,KOR
+Dhaka,0.0,0.0,0.0,0.0,0.0,success,41,Bangladesh,BGD
+Chattogram,0.0,0.0,0.0,0.0,0.0,success,42,Bangladesh,BGD
+Thimphu,0.0,0.0,0.0,0.0,0.0,success,44,Bhutan,BTN
+Mumbai,0.0,0.0,0.0,0.0,0.0,success,47,India,IND
+Panaji,1.0,1.0,0.0,0.0,1.0,success,48,India,IND
+Isfahan,0.0,0.0,0.0,0.0,0.0,success,51,Iran,IRN
+Pokhara,0.0,0.0,0.0,0.0,0.0,success,54,Nepal,NPL
+Karachi,0.0,0.0,0.0,0.0,0.0,success,56,Pakistan,PAK
+Lahore,0.0,0.0,0.0,0.0,0.0,success,57,Pakistan,PAK
+Astana,0.0,0.0,0.0,0.0,0.0,success,62,Kazakhstan,KAZ
+Osh,0.0,0.0,0.0,0.0,0.0,success,65,Kyrgyzstan,KGZ
+Khujand,0.0,0.0,0.0,0.0,0.0,success,67,Tajikistan,TJK
+Tashkent,0.0,0.0,0.0,0.0,0.0,success,69,Uzbekistan,UZB
+Bukhara,0.0,0.0,0.0,0.0,0.0,success,71,Uzbekistan,UZB
+Gyumri,0.0,0.0,0.0,0.0,0.0,success,73,Armenia,ARM
+Nicosia,0.0,0.0,0.0,0.0,0.0,success,77,Cyprus,CYP
+Paphos,1.0,0.0,1.0,0.0,0.0,success,79,Cyprus,CYP
+Tbilisi,0.0,0.0,0.0,0.0,0.0,success,80,Georgia,GEO
+Kutaisi,0.0,0.0,0.0,0.0,0.0,success,82,Georgia,GEO
+Baghdad,0.0,0.0,0.0,0.0,0.0,success,84,Iraq,IRQ
+Jerusalem,0.0,0.0,0.0,0.0,0.0,success,86,Israel,ISR
+Haifa,0.0,0.0,0.0,0.0,0.0,success,87,Israel,ISR
+Aqaba,0.0,0.0,0.0,0.0,0.0,success,89,Jordan,JOR
+Kuwait City,0.0,0.0,0.0,0.0,0.0,success,90,Kuwait,KWT
+Muscat,0.0,0.0,0.0,0.0,0.0,success,92,Oman,OMN
+Doha,0.0,0.0,0.0,0.0,0.0,success,94,Qatar,QAT
+Al Khobar,0.0,0.0,0.0,0.0,0.0,success,97,Saudi Arabia,SAU
+Damascus,0.0,0.0,0.0,0.0,0.0,success,99,Syria,SYR
+Istanbul,0.0,0.0,0.0,0.0,0.0,success,100,Türkiye,TUR
+Antalya,0.0,0.0,0.0,0.0,0.0,success,102,Türkiye,TUR
+Abu Dhabi,0.0,0.0,0.0,0.0,0.0,success,104,United Arab Emirates,ARE
+Sana'a,0.0,0.0,0.0,0.0,0.0,success,106,Yemen,YEM
+Kuala Belait,0.0,0.0,0.0,0.0,0.0,success,2,Brunei,BRN
+Siem Reap,,,,,,failed,4,Cambodia,KHM
+Jakarta,,,,,,failed,6,Indonesia,IDN
+Yogyakarta,,,,,,failed,8,Indonesia,IDN
+Luang Prabang,0.0,0.0,0.0,0.0,0.0,success,10,Laos,LAO
+Kuala Lumpur,1.0,1.0,0.0,0.0,1.0,success,12,Malaysia,MYS
+Johor Bahru,,,,,,failed,14,Malaysia,MYS
+Mandalay,0.0,0.0,0.0,0.0,0.0,success,16,Myanmar,MMR
+Davao,,,,,,failed,20,Philippines,PHL
+Bangkok,1.0,0.0,0.0,1.0,0.0,success,22,Thailand,THA
+Phuket,,,,,,failed,24,Thailand,THA
+Ho Chi Minh City,0.0,0.0,0.0,0.0,0.0,success,26,Vietnam,VNM
+Da Nang,0.0,0.0,0.0,0.0,0.0,success,28,Vietnam,VNM
+Beijing,,,,,,failed,30,China,CHN
+Shenzhen,0.0,0.0,0.0,0.0,0.0,success,31,China,CHN
+Fukuoka,,,,,,failed,34,Japan,JPN
+Pyongyang,,,,,,failed,36,North Korea,PRK
+Busan,,,,,,failed,38,South Korea,KOR
+Jeju,0.0,0.0,0.0,0.0,0.0,success,39,South Korea,KOR
+Kabul,,,,,,failed,40,Afghanistan,AFG
+Cox's Bazar,0.0,0.0,0.0,0.0,0.0,success,43,Bangladesh,BGD
+Paro,0.0,0.0,0.0,0.0,0.0,success,45,Bhutan,BTN
+Bengaluru,,,,,,failed,46,India,IND
+Tehran,,,,,,failed,49,Iran,IRN
+Shiraz,,,,,,failed,50,Iran,IRN
+Malé,2.0,1.0,1.0,0.0,1.0,success,52,Maldives,MDV
+Kathmandu,,,,,,failed,53,Nepal,NPL
+Islamabad,0.0,0.0,0.0,0.0,0.0,success,55,Pakistan,PAK
+Colombo,,,,,,failed,58,Sri Lanka,LKA
+Galle,24.0,21.0,3.0,0.0,1.0,success,59,Sri Lanka,LKA
+Kandy,,,,,,failed,60,Sri Lanka,LKA
+Almaty,,,,,,failed,61,Kazakhstan,KAZ
+Shymkent,,,,,,failed,63,Kazakhstan,KAZ
+Bishkek,,,,,,failed,64,Kyrgyzstan,KGZ
+Dushanbe,,,,,,failed,66,Tajikistan,TJK
+Ashgabat,0.0,0.0,0.0,0.0,0.0,success,68,Turkmenistan,TKM
+Samarkand,,,,,,failed,70,Uzbekistan,UZB
+Yerevan,,,,,,failed,72,Armenia,ARM
+Baku,,,,,,failed,74,Azerbaijan,AZE
+Ganja,0.0,0.0,0.0,0.0,0.0,success,75,Azerbaijan,AZE
+Manama,,,,,,failed,76,Bahrain,BHR
+Limassol,,,,,,failed,78,Cyprus,CYP
+Batumi,0.0,0.0,0.0,0.0,0.0,success,81,Georgia,GEO
+Erbil,,,,,,failed,83,Iraq,IRQ
+Tel Aviv,,,,,,failed,85,Israel,ISR
+Amman,,,,,,failed,88,Jordan,JOR
+Beirut,,,,,,failed,91,Lebanon,LBN
+Salalah,0.0,0.0,0.0,0.0,0.0,success,93,Oman,OMN
+Riyadh,,,,,,failed,95,Saudi Arabia,SAU
+Jeddah,0.0,0.0,0.0,0.0,0.0,success,96,Saudi Arabia,SAU
+Ramallah,,,,,,failed,98,State of Palestine,PSE
+Ankara,0.0,0.0,0.0,0.0,0.0,success,101,Türkiye,TUR
+Dubai,,,,,,failed,103,United Arab Emirates,ARE
+Sharjah,0.0,0.0,0.0,0.0,0.0,success,105,United Arab Emirates,ARE

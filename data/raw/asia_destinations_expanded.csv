@@ -1,0 +1,107 @@
+destination_id,country,iso3,m49_code,region,destination,destination_rank,destination_type
+1,Brunei,BRN,096,South-eastern Asia,Bandar Seri Begawan,1,Capital
+2,Brunei,BRN,096,South-eastern Asia,Kuala Belait,2,Regional city
+3,Cambodia,KHM,116,South-eastern Asia,Phnom Penh,1,Capital
+4,Cambodia,KHM,116,South-eastern Asia,Siem Reap,2,Tourism hub
+5,Cambodia,KHM,116,South-eastern Asia,Sihanoukville,3,Tourism hub
+6,Indonesia,IDN,360,South-eastern Asia,Jakarta,1,Business hub
+7,Indonesia,IDN,360,South-eastern Asia,Denpasar,2,Tourism hub
+8,Indonesia,IDN,360,South-eastern Asia,Yogyakarta,3,Tourism hub
+9,Laos,LAO,418,South-eastern Asia,Vientiane,1,Capital
+10,Laos,LAO,418,South-eastern Asia,Luang Prabang,2,Tourism hub
+11,Laos,LAO,418,South-eastern Asia,Pakse,3,Regional city
+12,Malaysia,MYS,458,South-eastern Asia,Kuala Lumpur,1,Business hub
+13,Malaysia,MYS,458,South-eastern Asia,George Town,2,Tourism hub
+14,Malaysia,MYS,458,South-eastern Asia,Johor Bahru,3,Regional city
+15,Myanmar,MMR,104,South-eastern Asia,Yangon,1,Business hub
+16,Myanmar,MMR,104,South-eastern Asia,Mandalay,2,Regional city
+17,Myanmar,MMR,104,South-eastern Asia,Naypyidaw,3,Capital
+18,Philippines,PHL,608,South-eastern Asia,Manila,1,Business hub
+19,Philippines,PHL,608,South-eastern Asia,Cebu,2,Tourism and business hub
+20,Philippines,PHL,608,South-eastern Asia,Davao,3,Regional city
+21,Singapore,SGP,702,South-eastern Asia,Singapore,1,City state
+22,Thailand,THA,764,South-eastern Asia,Bangkok,1,Business hub
+23,Thailand,THA,764,South-eastern Asia,Chiang Mai,2,Digital nomad hub
+24,Thailand,THA,764,South-eastern Asia,Phuket,3,Tourism hub
+25,Timor-Leste,TLS,626,South-eastern Asia,Dili,1,Capital
+26,Vietnam,VNM,704,South-eastern Asia,Ho Chi Minh City,1,Business hub
+27,Vietnam,VNM,704,South-eastern Asia,Hanoi,2,Capital
+28,Vietnam,VNM,704,South-eastern Asia,Da Nang,3,Tourism and remote work hub
+29,China,CHN,156,Eastern Asia,Shanghai,1,Business hub
+30,China,CHN,156,Eastern Asia,Beijing,2,Capital
+31,China,CHN,156,Eastern Asia,Shenzhen,3,Business and technology hub
+32,Japan,JPN,392,Eastern Asia,Tokyo,1,Business hub
+33,Japan,JPN,392,Eastern Asia,Osaka,2,Business and tourism hub
+34,Japan,JPN,392,Eastern Asia,Fukuoka,3,Regional and remote work hub
+35,Mongolia,MNG,496,Eastern Asia,Ulaanbaatar,1,Capital
+36,North Korea,PRK,408,Eastern Asia,Pyongyang,1,Capital
+37,South Korea,KOR,410,Eastern Asia,Seoul,1,Business hub
+38,South Korea,KOR,410,Eastern Asia,Busan,2,Tourism and business hub
+39,South Korea,KOR,410,Eastern Asia,Jeju,3,Tourism hub
+40,Afghanistan,AFG,004,Southern Asia,Kabul,1,Capital
+41,Bangladesh,BGD,050,Southern Asia,Dhaka,1,Capital
+42,Bangladesh,BGD,050,Southern Asia,Chattogram,2,Regional city
+43,Bangladesh,BGD,050,Southern Asia,Cox's Bazar,3,Tourism hub
+44,Bhutan,BTN,064,Southern Asia,Thimphu,1,Capital
+45,Bhutan,BTN,064,Southern Asia,Paro,2,Tourism hub
+46,India,IND,356,Southern Asia,Bengaluru,1,Technology and business hub
+47,India,IND,356,Southern Asia,Mumbai,2,Business hub
+48,India,IND,356,Southern Asia,Goa,3,Tourism and remote work hub
+49,Iran,IRN,364,Southern Asia,Tehran,1,Capital
+50,Iran,IRN,364,Southern Asia,Shiraz,2,Tourism hub
+51,Iran,IRN,364,Southern Asia,Isfahan,3,Tourism hub
+52,Maldives,MDV,462,Southern Asia,Malé,1,Capital
+53,Nepal,NPL,524,Southern Asia,Kathmandu,1,Capital
+54,Nepal,NPL,524,Southern Asia,Pokhara,2,Tourism and remote work hub
+55,Pakistan,PAK,586,Southern Asia,Islamabad,1,Capital
+56,Pakistan,PAK,586,Southern Asia,Karachi,2,Business hub
+57,Pakistan,PAK,586,Southern Asia,Lahore,3,Cultural and business hub
+58,Sri Lanka,LKA,144,Southern Asia,Colombo,1,Business hub
+59,Sri Lanka,LKA,144,Southern Asia,Galle,2,Tourism hub
+60,Sri Lanka,LKA,144,Southern Asia,Kandy,3,Tourism hub
+61,Kazakhstan,KAZ,398,Central Asia,Almaty,1,Business and cultural hub
+62,Kazakhstan,KAZ,398,Central Asia,Astana,2,Capital
+63,Kazakhstan,KAZ,398,Central Asia,Shymkent,3,Regional city
+64,Kyrgyzstan,KGZ,417,Central Asia,Bishkek,1,Capital
+65,Kyrgyzstan,KGZ,417,Central Asia,Osh,2,Regional city
+66,Tajikistan,TJK,762,Central Asia,Dushanbe,1,Capital
+67,Tajikistan,TJK,762,Central Asia,Khujand,2,Regional city
+68,Turkmenistan,TKM,795,Central Asia,Ashgabat,1,Capital
+69,Uzbekistan,UZB,860,Central Asia,Tashkent,1,Capital
+70,Uzbekistan,UZB,860,Central Asia,Samarkand,2,Tourism hub
+71,Uzbekistan,UZB,860,Central Asia,Bukhara,3,Tourism hub
+72,Armenia,ARM,051,Western Asia,Yerevan,1,Capital
+73,Armenia,ARM,051,Western Asia,Gyumri,2,Regional city
+74,Azerbaijan,AZE,031,Western Asia,Baku,1,Capital
+75,Azerbaijan,AZE,031,Western Asia,Ganja,2,Regional city
+76,Bahrain,BHR,048,Western Asia,Manama,1,Capital
+77,Cyprus,CYP,196,Western Asia,Nicosia,1,Capital
+78,Cyprus,CYP,196,Western Asia,Limassol,2,Tourism and business hub
+79,Cyprus,CYP,196,Western Asia,Paphos,3,Tourism hub
+80,Georgia,GEO,268,Western Asia,Tbilisi,1,Capital and remote work hub
+81,Georgia,GEO,268,Western Asia,Batumi,2,Tourism and remote work hub
+82,Georgia,GEO,268,Western Asia,Kutaisi,3,Regional city
+83,Iraq,IRQ,368,Western Asia,Erbil,1,Business hub
+84,Iraq,IRQ,368,Western Asia,Baghdad,2,Capital
+85,Israel,ISR,376,Western Asia,Tel Aviv,1,Business and technology hub
+86,Israel,ISR,376,Western Asia,Jerusalem,2,Tourism and cultural hub
+87,Israel,ISR,376,Western Asia,Haifa,3,Regional city
+88,Jordan,JOR,400,Western Asia,Amman,1,Capital
+89,Jordan,JOR,400,Western Asia,Aqaba,2,Tourism hub
+90,Kuwait,KWT,414,Western Asia,Kuwait City,1,Capital
+91,Lebanon,LBN,422,Western Asia,Beirut,1,Capital
+92,Oman,OMN,512,Western Asia,Muscat,1,Capital
+93,Oman,OMN,512,Western Asia,Salalah,2,Tourism hub
+94,Qatar,QAT,634,Western Asia,Doha,1,Capital
+95,Saudi Arabia,SAU,682,Western Asia,Riyadh,1,Capital and business hub
+96,Saudi Arabia,SAU,682,Western Asia,Jeddah,2,Business and tourism hub
+97,Saudi Arabia,SAU,682,Western Asia,Al Khobar,3,Business hub
+98,State of Palestine,PSE,275,Western Asia,Ramallah,1,Administrative and business hub
+99,Syria,SYR,760,Western Asia,Damascus,1,Capital
+100,Türkiye,TUR,792,Western Asia,Istanbul,1,Business and tourism hub
+101,Türkiye,TUR,792,Western Asia,Ankara,2,Capital
+102,Türkiye,TUR,792,Western Asia,Antalya,3,Tourism hub
+103,United Arab Emirates,ARE,784,Western Asia,Dubai,1,Business and remote work hub
+104,United Arab Emirates,ARE,784,Western Asia,Abu Dhabi,2,Capital and business hub
+105,United Arab Emirates,ARE,784,Western Asia,Sharjah,3,Regional city
+106,Yemen,YEM,887,Western Asia,Sana'a,1,Capital

@@ -1,0 +1,101 @@
+destination,national_parks_40km,nature_reserves_40km,protected_nature_areas_40km,nature_access_available,nature_collection_status,destination_id,country,iso3
+Bandar Seri Begawan,0.0,1.0,0.0,1.0,success,1,Brunei,BRN
+Kuala Belait,,,,,failed,2,Brunei,BRN
+Phnom Penh,0.0,0.0,0.0,0.0,success,3,Cambodia,KHM
+Siem Reap,,,,,failed,4,Cambodia,KHM
+Sihanoukville,4.0,0.0,0.0,1.0,success,5,Cambodia,KHM
+Jakarta,,,,,failed,6,Indonesia,IDN
+Denpasar,1.0,4.0,6.0,1.0,success,7,Indonesia,IDN
+Yogyakarta,,,,,failed,8,Indonesia,IDN
+Vientiane,2.0,0.0,1.0,1.0,success,9,Laos,LAO
+Luang Prabang,,,,,failed,10,Laos,LAO
+Pakse,3.0,0.0,2.0,1.0,success,11,Laos,LAO
+Kuala Lumpur,,,,,failed,12,Malaysia,MYS
+George Town,0.0,4.0,4.0,1.0,success,13,Malaysia,MYS
+Johor Bahru,,,,,failed,14,Malaysia,MYS
+Yangon,,,,,failed,15,Myanmar,MMR
+Mandalay,0.0,19.0,0.0,1.0,success,16,Myanmar,MMR
+Naypyidaw,,,,,failed,17,Myanmar,MMR
+Manila,1.0,7.0,13.0,1.0,success,18,Philippines,PHL
+Cebu,,,,,failed,19,Philippines,PHL
+Davao,,,,,failed,20,Philippines,PHL
+Singapore,0.0,11.0,6.0,1.0,success,21,Singapore,SGP
+Bangkok,,,,,failed,22,Thailand,THA
+Chiang Mai,8.0,2.0,0.0,1.0,success,23,Thailand,THA
+Phuket,,,,,failed,24,Thailand,THA
+Dili,0.0,2.0,1.0,1.0,success,25,Timor-Leste,TLS
+Ho Chi Minh City,,,,,failed,26,Vietnam,VNM
+Hanoi,,,,,failed,27,Vietnam,VNM
+Da Nang,,,,,failed,28,Vietnam,VNM
+Shanghai,1.0,7.0,1.0,1.0,success,29,China,CHN
+Beijing,0.0,23.0,2.0,1.0,success,30,China,CHN
+Shenzhen,,,,,failed,31,China,CHN
+Tokyo,0.0,45.0,12.0,1.0,success,32,Japan,JPN
+Osaka,,,,,failed,33,Japan,JPN
+Fukuoka,0.0,1.0,3.0,1.0,success,34,Japan,JPN
+Ulaanbaatar,1.0,4.0,1.0,1.0,success,35,Mongolia,MNG
+Pyongyang,0.0,0.0,2.0,1.0,success,36,North Korea,PRK
+Seoul,1.0,14.0,0.0,1.0,success,37,South Korea,KOR
+Busan,0.0,3.0,2.0,1.0,success,38,South Korea,KOR
+Jeju,1.0,2.0,0.0,1.0,success,39,South Korea,KOR
+Kabul,0.0,0.0,1.0,1.0,success,40,Afghanistan,AFG
+Dhaka,1.0,2.0,7.0,1.0,success,41,Bangladesh,BGD
+Chattogram,0.0,5.0,0.0,1.0,success,42,Bangladesh,BGD
+Cox's Bazar,0.0,5.0,1.0,1.0,success,43,Bangladesh,BGD
+Thimphu,1.0,0.0,0.0,1.0,success,44,Bhutan,BTN
+Paro,,,,,failed,45,Bhutan,BTN
+Bengaluru,1.0,2.0,6.0,1.0,success,46,India,IND
+Mumbai,1.0,8.0,6.0,1.0,success,47,India,IND
+Panaji,0.0,17.0,13.0,1.0,success,48,India,IND
+Tehran,,,,,failed,49,Iran,IRN
+Shiraz,0.0,7.0,2.0,1.0,success,50,Iran,IRN
+Isfahan,1.0,4.0,11.0,1.0,success,51,Iran,IRN
+Malé,0.0,0.0,1.0,1.0,success,52,Maldives,MDV
+Kathmandu,3.0,1.0,3.0,1.0,success,53,Nepal,NPL
+Pokhara,0.0,3.0,6.0,1.0,success,54,Nepal,NPL
+Islamabad,3.0,4.0,4.0,1.0,success,55,Pakistan,PAK
+Karachi,0.0,5.0,0.0,1.0,success,56,Pakistan,PAK
+Lahore,,,,,failed,57,Pakistan,PAK
+Colombo,,,,,failed,58,Sri Lanka,LKA
+Galle,,,,,failed,59,Sri Lanka,LKA
+Kandy,1.0,7.0,2.0,1.0,success,60,Sri Lanka,LKA
+Almaty,,,,,failed,61,Kazakhstan,KAZ
+Astana,0.0,0.0,0.0,0.0,success,62,Kazakhstan,KAZ
+Shymkent,,,,,failed,63,Kazakhstan,KAZ
+Bishkek,1.0,1.0,1.0,1.0,success,64,Kyrgyzstan,KGZ
+Osh,,,,,failed,65,Kyrgyzstan,KGZ
+Dushanbe,0.0,0.0,0.0,0.0,success,66,Tajikistan,TJK
+Khujand,,,,,failed,67,Tajikistan,TJK
+Ashgabat,0.0,2.0,5.0,1.0,success,68,Turkmenistan,TKM
+Tashkent,,,,,failed,69,Uzbekistan,UZB
+Samarkand,,,,,failed,70,Uzbekistan,UZB
+Bukhara,0.0,2.0,0.0,1.0,success,71,Uzbekistan,UZB
+Yerevan,,,,,failed,72,Armenia,ARM
+Gyumri,,,,,failed,73,Armenia,ARM
+Baku,1.0,0.0,1.0,1.0,success,74,Azerbaijan,AZE
+Ganja,2.0,0.0,0.0,1.0,success,75,Azerbaijan,AZE
+Manama,,,,,failed,76,Bahrain,BHR
+Nicosia,,,,,failed,77,Cyprus,CYP
+Limassol,0.0,5.0,45.0,1.0,success,78,Cyprus,CYP
+Paphos,,,,,failed,79,Cyprus,CYP
+Tbilisi,2.0,3.0,3.0,1.0,success,80,Georgia,GEO
+Batumi,,,,,failed,81,Georgia,GEO
+Kutaisi,6.0,3.0,16.0,1.0,success,82,Georgia,GEO
+Erbil,0.0,5.0,0.0,1.0,success,83,Iraq,IRQ
+Baghdad,0.0,2.0,10.0,1.0,success,84,Iraq,IRQ
+Tel Aviv,,,,,failed,85,Israel,ISR
+Jerusalem,0.0,17.0,66.0,1.0,success,86,Israel,ISR
+Haifa,,,,,failed,87,Israel,ISR
+Amman,0.0,2.0,1.0,1.0,success,88,Jordan,JOR
+Aqaba,,,,,failed,89,Jordan,JOR
+Kuwait City,0.0,4.0,1.0,1.0,success,90,Kuwait,KWT
+Beirut,,,,,failed,91,Lebanon,LBN
+Muscat,0.0,4.0,0.0,1.0,success,92,Oman,OMN
+Salalah,,,,,failed,93,Oman,OMN
+Doha,,,,,failed,94,Qatar,QAT
+Riyadh,0.0,1.0,0.0,1.0,success,95,Saudi Arabia,SAU
+Jeddah,0.0,0.0,1.0,1.0,success,96,Saudi Arabia,SAU
+Al Khobar,0.0,1.0,0.0,1.0,success,97,Saudi Arabia,SAU
+Ramallah,0.0,26.0,68.0,1.0,success,98,State of Palestine,PSE
+Damascus,,,,,failed,99,Syria,SYR
+Istanbul,12.0,26.0,2.0,1.0,success,100,Türkiye,TUR

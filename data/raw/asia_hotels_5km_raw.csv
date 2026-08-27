@@ -1,0 +1,107 @@
+destination_id,country,destination,latitude,longitude,mapped_hotels_5km,collection_status
+1,Brunei,Bandar Seri Begawan,4.8895453,114.9417574,25.0,successful
+2,Brunei,Kuala Belait,4.5845101,114.1932373,7.0,successful
+3,Cambodia,Phnom Penh,11.5682710,104.9224426,308.0,successful
+4,Cambodia,Siem Reap,13.3617562,103.8590321,418.0,successful
+5,Cambodia,Sihanoukville,10.6220485,103.5223365,89.0,successful
+6,Indonesia,Jakarta,-6.1754049,106.8271680,427.0,successful
+7,Indonesia,Denpasar,-8.6653349,115.2176191,662.0,successful
+8,Indonesia,Yogyakarta,-7.8013490,110.3647351,471.0,successful
+9,Laos,Vientiane,17.9640988,102.6133707,180.0,successful
+10,Laos,Luang Prabang,19.8887438,102.1358980,165.0,successful
+11,Laos,Pakse,15.1201461,105.8043971,51.0,successful
+12,Malaysia,Kuala Lumpur,3.1516964,101.6942371,450.0,successful
+13,Malaysia,George Town,5.4141619,100.3287352,169.0,successful
+14,Malaysia,Johor Bahru,1.4581986,103.7649059,76.0,successful
+15,Myanmar,Yangon,16.7967129,96.1609916,221.0,successful
+16,Myanmar,Mandalay,21.9596834,96.0948743,155.0,successful
+17,Myanmar,Naypyidaw,19.7753289,96.1032552,3.0,successful
+18,Philippines,Manila,14.5904492,120.9803621,237.0,successful
+19,Philippines,Cebu,10.2934946,123.9018183,215.0,successful
+20,Philippines,Davao,7.0648306,125.6080623,161.0,successful
+21,Singapore,Singapore,1.2899175,103.8519072,428.0,successful
+22,Thailand,Bangkok,13.7524938,100.4935089,516.0,successful
+23,Thailand,Chiang Mai,18.7882778,98.9858802,563.0,successful
+24,Thailand,Phuket,7.8847901,98.3891503,107.0,successful
+25,Timor-Leste,Dili,-8.5536809,125.5784093,45.0,successful
+26,Vietnam,Ho Chi Minh City,10.7737261,106.7166008,499.0,successful
+27,Vietnam,Hanoi,21.0283334,105.8540410,545.0,successful
+28,Vietnam,Da Nang,16.0685010,108.2240242,453.0,successful
+29,China,Shanghai,31.2323437,121.4691024,361.0,successful
+30,China,Beijing,39.9057136,116.3912972,290.0,successful
+31,China,Shenzhen,22.5445741,114.0545429,87.0,successful
+32,Japan,Tokyo,35.6768601,139.7638947,553.0,successful
+33,Japan,Osaka,34.6937569,135.5014539,430.0,successful
+34,Japan,Fukuoka,33.5898988,130.4017509,158.0,successful
+35,Mongolia,Ulaanbaatar,47.9184676,106.9177016,141.0,successful
+36,North Korea,Pyongyang,39.0167979,125.7473609,16.0,successful
+37,South Korea,Seoul,37.5666791,126.9782914,268.0,successful
+38,South Korea,Busan,35.1799528,129.0752365,48.0,successful
+39,South Korea,Jeju,33.4998289,126.5313902,89.0,successful
+40,Afghanistan,Kabul,34.5269503,69.1850584,39.0,successful
+41,Bangladesh,Dhaka,23.7643863,90.3890144,142.0,successful
+42,Bangladesh,Chattogram,22.3337780,91.8344348,94.0,successful
+43,Bangladesh,Cox's Bazar,21.4420039,91.9812464,104.0,successful
+44,Bhutan,Thimphu,27.4713546,89.6336729,126.0,successful
+45,Bhutan,Paro,27.4307674,89.4129870,29.0,successful
+46,India,Bengaluru,12.9767936,77.5900820,250.0,successful
+47,India,Mumbai,19.0549990,72.8692035,81.0,successful
+48,India,Panaji,15.4989946,73.8282141,86.0,successful
+49,Iran,Tehran,35.6892523,51.3896004,130.0,successful
+50,Iran,Shiraz,29.6060218,52.5378041,143.0,successful
+51,Iran,Isfahan,32.6707877,51.6650002,121.0,successful
+52,Maldives,Malé,4.1779879,73.5107387,48.0,successful
+53,Nepal,Kathmandu,27.7083170,85.3205817,699.0,successful
+54,Nepal,Pokhara,28.2095380,83.9914020,518.0,successful
+55,Pakistan,Islamabad,33.6938118,73.0651511,83.0,successful
+56,Pakistan,Karachi,24.8546842,67.0207055,156.0,successful
+57,Pakistan,Lahore,31.5656822,74.3141829,60.0,successful
+58,Sri Lanka,Colombo,6.9388614,79.8542005,99.0,successful
+59,Sri Lanka,Galle,6.0328139,80.2149550,154.0,successful
+60,Sri Lanka,Kandy,7.2931208,80.6350358,205.0,successful
+61,Kazakhstan,Almaty,43.2363924,76.9457275,92.0,successful
+62,Kazakhstan,Astana,51.1282804,71.4304708,68.0,successful
+63,Kazakhstan,Shymkent,42.3146962,69.5883282,36.0,successful
+64,Kyrgyzstan,Bishkek,42.8761424,74.6036724,104.0,successful
+65,Kyrgyzstan,Osh,40.5172678,72.8049894,24.0,successful
+66,Tajikistan,Dushanbe,38.5856814,68.7603310,37.0,successful
+67,Tajikistan,Khujand,40.2842191,69.6191174,16.0,successful
+68,Turkmenistan,Ashgabat,37.9378322,58.2359467,0.0,successful
+69,Uzbekistan,Tashkent,41.3123363,69.2787079,198.0,successful
+70,Uzbekistan,Samarkand,39.6550017,66.9756954,153.0,successful
+71,Uzbekistan,Bukhara,39.7759835,64.4151530,137.0,successful
+72,Armenia,Yerevan,40.1777112,44.5126233,208.0,successful
+73,Armenia,Gyumri,40.7841374,43.8439415,22.0,successful
+74,Azerbaijan,Baku,40.3755885,49.8328009,210.0,successful
+75,Azerbaijan,Ganja,40.6798083,46.3597178,12.0,successful
+76,Bahrain,Manama,26.2235041,50.5822436,143.0,successful
+77,Cyprus,Nicosia,35.1746503,33.3638783,33.0,successful
+78,Cyprus,Limassol,34.6852901,33.0332657,21.0,successful
+79,Cyprus,Paphos,34.7743988,32.4231586,84.0,successful
+80,Georgia,Tbilisi,41.6934591,44.8014495,513.0,successful
+81,Georgia,Batumi,41.6509502,41.6360085,242.0,successful
+82,Georgia,Kutaisi,42.2596791,42.6633738,81.0,successful
+83,Iraq,Erbil,36.1911744,44.0094145,336.0,successful
+84,Iraq,Baghdad,33.3061701,44.3872213,140.0,successful
+85,Israel,Tel Aviv,32.0852997,34.7818064,85.0,successful
+86,Israel,Jerusalem,31.7788472,35.2257856,112.0,successful
+87,Israel,Haifa,32.8191218,34.9983856,20.0,successful
+88,Jordan,Amman,31.9515694,35.9239625,115.0,successful
+89,Jordan,Aqaba,29.5266483,35.0075433,68.0,successful
+90,Kuwait,Kuwait City,29.3796532,47.9734174,24.0,successful
+91,Lebanon,Beirut,33.8959203,35.4784300,97.0,successful
+92,Oman,Muscat,23.6123628,58.5938134,19.0,successful
+93,Oman,Salalah,17.0174945,54.1010923,31.0,successful
+94,Qatar,Doha,25.2856329,51.5264162,155.0,successful
+95,Saudi Arabia,Riyadh,24.6389160,46.7160104,29.0,successful
+96,Saudi Arabia,Jeddah,21.5504432,39.1742363,58.0,successful
+97,Saudi Arabia,Al Khobar,26.3039999,50.1960237,36.0,successful
+98,State of Palestine,Ramallah,31.8978012,35.1924223,33.0,successful
+99,Syria,Damascus,33.5130695,36.3095814,81.0,successful
+100,Türkiye,Istanbul,41.0063810,28.9758715,1302.0,successful
+101,Türkiye,Ankara,39.9207759,32.8540497,142.0,successful
+102,Türkiye,Antalya,36.8865728,30.7030242,170.0,successful
+103,United Arab Emirates,Dubai,25.2647227,55.2924146,385.0,successful
+104,United Arab Emirates,Abu Dhabi,24.4538352,54.3774014,61.0,successful
+105,United Arab Emirates,Sharjah,25.3461498,55.4210633,66.0,successful
+106,Yemen,Sana'a,15.3538569,44.2058841,157.0,successful

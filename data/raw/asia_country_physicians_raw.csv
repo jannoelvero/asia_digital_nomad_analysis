@@ -1,0 +1,49 @@
+country,iso3,physicians_year,physicians_per_1000,physicians_data_freshness,physicians_source
+Afghanistan,AFG,2023,0.317,current,World Bank / WHO
+Armenia,ARM,2022,3.36,current,World Bank / WHO
+Azerbaijan,AZE,2022,3.185,current,World Bank / WHO
+Bahrain,BHR,2020,0.741,recent,World Bank / WHO
+Bangladesh,BGD,2023,0.722,current,World Bank / WHO
+Bhutan,BTN,2022,0.553,current,World Bank / WHO
+Brunei,BRN,2021,1.886,recent,World Bank / WHO
+Cambodia,KHM,2019,0.211,older,World Bank / WHO
+China,CHN,2022,3.112,current,World Bank / WHO
+Cyprus,CYP,2022,3.556,current,World Bank / WHO
+Georgia,GEO,2023,5.642,current,World Bank / WHO
+India,IND,2020,0.723,recent,World Bank / WHO
+Indonesia,IDN,2023,0.524,current,World Bank / WHO
+Iran,IRN,2023,1.811,current,World Bank / WHO
+Iraq,IRQ,2022,1.022,current,World Bank / WHO
+Israel,ISR,2023,3.797,current,World Bank / WHO
+Japan,JPN,2022,2.649,current,World Bank / WHO
+Jordan,JOR,2022,2.851,current,World Bank / WHO
+Kazakhstan,KAZ,2023,3.754,current,World Bank / WHO
+Kuwait,KWT,2020,2.273,recent,World Bank / WHO
+Kyrgyzstan,KGZ,2023,1.568,current,World Bank / WHO
+Laos,LAO,2022,0.331,current,World Bank / WHO
+Lebanon,LBN,2020,2.68,recent,World Bank / WHO
+Malaysia,MYS,2023,2.341,current,World Bank / WHO
+Maldives,MDV,2019,2.235,older,World Bank / WHO
+Mongolia,MNG,2022,4.13,current,World Bank / WHO
+Myanmar,MMR,2019,0.757,older,World Bank / WHO
+Nepal,NPL,2023,1.011,current,World Bank / WHO
+North Korea,PRK,2017,3.628,older,World Bank / WHO
+Oman,OMN,2022,1.992,current,World Bank / WHO
+Pakistan,PAK,2021,1.16,recent,World Bank / WHO
+Philippines,PHL,2021,0.792,recent,World Bank / WHO
+Qatar,QAT,2023,3.022,current,World Bank / WHO
+Saudi Arabia,SAU,2023,3.406,current,World Bank / WHO
+Singapore,SGP,2022,2.834,current,World Bank / WHO
+South Korea,KOR,2022,2.61,current,World Bank / WHO
+Sri Lanka,LKA,2023,1.136,current,World Bank / WHO
+State of Palestine,PSE,2018,2.168,older,World Bank / WHO
+Syria,SYR,2021,1.521,recent,World Bank / WHO
+Tajikistan,TJK,2023,1.87,current,World Bank / WHO
+Thailand,THA,2021,0.541,recent,World Bank / WHO
+Timor-Leste,TLS,2020,0.752,recent,World Bank / WHO
+Turkmenistan,TKM,2023,1.93,current,World Bank / WHO
+Türkiye,TUR,2022,2.236,current,World Bank / WHO
+United Arab Emirates,ARE,2023,2.992,current,World Bank / WHO
+Uzbekistan,UZB,2021,2.805,recent,World Bank / WHO
+Vietnam,VNM,2021,1.107,recent,World Bank / WHO
+Yemen,YEM,2023,0.098,current,World Bank / WHO

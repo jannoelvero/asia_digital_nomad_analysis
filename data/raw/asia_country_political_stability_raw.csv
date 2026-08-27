@@ -1,0 +1,49 @@
+country,iso3,political_stability_estimate,political_stability_score,political_stability_year,political_stability_source,political_stability_data_status
+Afghanistan,AFG,-2.2052112,28.2258568,2024,World Bank Worldwide Governance Indicators,available
+Armenia,ARM,-0.7232972999999999,53.5393178,2024,World Bank Worldwide Governance Indicators,available
+Azerbaijan,AZE,-0.1404058,63.4960375,2024,World Bank Worldwide Governance Indicators,available
+Bahrain,BHR,-0.2758672,61.18214,2024,World Bank Worldwide Governance Indicators,available
+Bangladesh,BGD,-1.4629508999999998,40.904850599999996,2024,World Bank Worldwide Governance Indicators,available
+Bhutan,BTN,1.3541153,89.02484969999999,2024,World Bank Worldwide Governance Indicators,available
+Brunei,BRN,1.2027245,86.43885259999999,2024,World Bank Worldwide Governance Indicators,available
+Cambodia,KHM,0.1284232,68.0880671,2024,World Bank Worldwide Governance Indicators,available
+China,CHN,-0.15333639999999998,63.2751622,2024,World Bank Worldwide Governance Indicators,available
+Cyprus,CYP,0.38586129999999996,72.4855218,2024,World Bank Worldwide Governance Indicators,available
+Georgia,GEO,-0.6127592,55.427485499999996,2024,World Bank Worldwide Governance Indicators,available
+India,IND,-0.7857624999999999,52.4723123,2024,World Bank Worldwide Governance Indicators,available
+Indonesia,IDN,-0.6091274999999999,55.4895207,2024,World Bank Worldwide Governance Indicators,available
+Iran,IRN,-1.5811883999999998,38.8851649,2024,World Bank Worldwide Governance Indicators,available
+Iraq,IRQ,-2.0642762,30.633252199999998,2024,World Bank Worldwide Governance Indicators,available
+Israel,ISR,-1.0375014999999999,48.1722073,2024,World Bank Worldwide Governance Indicators,available
+Japan,JPN,1.1343227999999999,85.270442,2024,World Bank Worldwide Governance Indicators,available
+Jordan,JOR,-0.3501687,59.9129515,2024,World Bank Worldwide Governance Indicators,available
+Kazakhstan,KAZ,-0.2827558,61.0644717,2024,World Bank Worldwide Governance Indicators,available
+Kuwait,KWT,0.2939367,70.9153025,2024,World Bank Worldwide Governance Indicators,available
+Kyrgyzstan,KGZ,-0.5045251,57.2762971,2024,World Bank Worldwide Governance Indicators,available
+Laos,LAO,0.5576599,75.4201168,2024,World Bank Worldwide Governance Indicators,available
+Lebanon,LBN,-1.3896806,42.1564246,2024,World Bank Worldwide Governance Indicators,available
+Malaysia,MYS,0.3847799,72.4670498,2024,World Bank Worldwide Governance Indicators,available
+Maldives,MDV,-0.0544563,64.9641925,2024,World Bank Worldwide Governance Indicators,available
+Mongolia,MNG,0.4203821,73.0751923,2024,World Bank Worldwide Governance Indicators,available
+Myanmar,MMR,-2.0903985,30.1870415,2024,World Bank Worldwide Governance Indicators,available
+Nepal,NPL,-0.41461339999999997,58.812132899999995,2024,World Bank Worldwide Governance Indicators,available
+North Korea,PRK,0.3220654,71.39578569999999,2024,World Bank Worldwide Governance Indicators,available
+Oman,OMN,0.6272361,76.6085897,2024,World Bank Worldwide Governance Indicators,available
+Pakistan,PAK,-2.0634311,30.6476878,2024,World Bank Worldwide Governance Indicators,available
+Philippines,PHL,-0.7741477,52.6707116,2024,World Bank Worldwide Governance Indicators,available
+Qatar,QAT,0.9511752,82.14198789999999,2024,World Bank Worldwide Governance Indicators,available
+Saudi Arabia,SAU,-0.048171,65.0715555,2024,World Bank Worldwide Governance Indicators,available
+Singapore,SGP,1.2318778,86.93683759999999,2024,World Bank Worldwide Governance Indicators,available
+South Korea,KOR,0.6393495,76.81550589999999,2024,World Bank Worldwide Governance Indicators,available
+Sri Lanka,LKA,-0.35030239999999996,59.9106677,2024,World Bank Worldwide Governance Indicators,available
+State of Palestine,PSE,-1.8763518,33.8433017,2024,World Bank Worldwide Governance Indicators,available
+Syria,SYR,-2.3680716,25.4439405,2024,World Bank Worldwide Governance Indicators,available
+Tajikistan,TJK,-0.2756522,61.1858126,2024,World Bank Worldwide Governance Indicators,available
+Thailand,THA,-0.6833311,54.2220045,2024,World Bank Worldwide Governance Indicators,available
+Timor-Leste,TLS,0.5260108,74.8794996,2024,World Bank Worldwide Governance Indicators,available
+Turkmenistan,TKM,0.24558919999999998,70.08944989999999,2024,World Bank Worldwide Governance Indicators,available
+Türkiye,TUR,-0.9707104999999999,49.3131044,2024,World Bank Worldwide Governance Indicators,available
+United Arab Emirates,ARE,0.7886704,79.36614589999999,2024,World Bank Worldwide Governance Indicators,available
+Uzbekistan,UZB,-0.0267335,65.4377423,2024,World Bank Worldwide Governance Indicators,available
+Vietnam,VNM,0.0056736,65.9913074,2024,World Bank Worldwide Governance Indicators,available
+Yemen,YEM,-2.7505641,18.9103565,2024,World Bank Worldwide Governance Indicators,available

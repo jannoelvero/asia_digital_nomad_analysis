@@ -1,0 +1,49 @@
+country,iso3,m49_code,region,destination
+Afghanistan,AFG,004,Southern Asia,Kabul
+Armenia,ARM,051,Western Asia,Yerevan
+Azerbaijan,AZE,031,Western Asia,Baku
+Bahrain,BHR,048,Western Asia,Manama
+Bangladesh,BGD,050,Southern Asia,Dhaka
+Bhutan,BTN,064,Southern Asia,Thimphu
+Brunei,BRN,096,South-eastern Asia,Bandar Seri Begawan
+Cambodia,KHM,116,South-eastern Asia,Phnom Penh
+China,CHN,156,Eastern Asia,Shanghai
+Cyprus,CYP,196,Western Asia,Nicosia
+Georgia,GEO,268,Western Asia,Tbilisi
+India,IND,356,Southern Asia,Bengaluru
+Indonesia,IDN,360,South-eastern Asia,Bali
+Iran,IRN,364,Southern Asia,Tehran
+Iraq,IRQ,368,Western Asia,Erbil
+Israel,ISR,376,Western Asia,Tel Aviv
+Japan,JPN,392,Eastern Asia,Tokyo
+Jordan,JOR,400,Western Asia,Amman
+Kazakhstan,KAZ,398,Central Asia,Almaty
+Kuwait,KWT,414,Western Asia,Kuwait City
+Kyrgyzstan,KGZ,417,Central Asia,Bishkek
+Laos,LAO,418,South-eastern Asia,Vientiane
+Lebanon,LBN,422,Western Asia,Beirut
+Malaysia,MYS,458,South-eastern Asia,Kuala Lumpur
+Maldives,MDV,462,Southern Asia,Malé
+Mongolia,MNG,496,Eastern Asia,Ulaanbaatar
+Myanmar,MMR,104,South-eastern Asia,Yangon
+Nepal,NPL,524,Southern Asia,Kathmandu
+North Korea,PRK,408,Eastern Asia,Pyongyang
+Oman,OMN,512,Western Asia,Muscat
+Pakistan,PAK,586,Southern Asia,Islamabad
+Philippines,PHL,608,South-eastern Asia,Manila
+Qatar,QAT,634,Western Asia,Doha
+Saudi Arabia,SAU,682,Western Asia,Riyadh
+Singapore,SGP,702,South-eastern Asia,Singapore
+South Korea,KOR,410,Eastern Asia,Seoul
+Sri Lanka,LKA,144,Southern Asia,Colombo
+State of Palestine,PSE,275,Western Asia,Ramallah
+Syria,SYR,760,Western Asia,Damascus
+Tajikistan,TJK,762,Central Asia,Dushanbe
+Thailand,THA,764,South-eastern Asia,Bangkok
+Timor-Leste,TLS,626,South-eastern Asia,Dili
+Turkmenistan,TKM,795,Central Asia,Ashgabat
+Türkiye,TUR,792,Western Asia,Istanbul
+United Arab Emirates,ARE,784,Western Asia,Dubai
+Uzbekistan,UZB,860,Central Asia,Tashkent
+Vietnam,VNM,704,South-eastern Asia,Ho Chi Minh City
+Yemen,YEM,887,Western Asia,Sana'a
